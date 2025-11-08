@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
+import ThemeToggle from "./ThemeToggle";
 
 const navItems = [
   { label: "About", href: "#about" },
@@ -60,22 +61,27 @@ export default function Navigation() {
                   {item.label}
                 </button>
               ))}
-              <Button 
-                size="sm"
-                variant="outline"
-                data-testid="button-nav-resume"
-              >
-                Resume
-              </Button>
+              <a href="/ABHINAV-TIWARI-Resume.pdf" download>
+                <Button 
+                  size="sm"
+                  variant="outline"
+                  data-testid="button-nav-resume"
+                >
+                  Resume
+                </Button>
+              </a>
+              <ThemeToggle />
             </div>
             
-            <button
-              className="md:hidden"
-              onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-              data-testid="button-mobile-menu"
-            >
-              {isMobileMenuOpen ? <X /> : <Menu />}
-            </button>
+            <div className="md:hidden flex items-center gap-2">
+              <ThemeToggle />
+              <button
+                onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+                data-testid="button-mobile-menu"
+              >
+                {isMobileMenuOpen ? <X /> : <Menu />}
+              </button>
+            </div>
           </div>
         </div>
       </nav>
@@ -96,13 +102,15 @@ export default function Navigation() {
                 {item.label}
               </button>
             ))}
-            <Button 
-              className="mt-4"
-              variant="outline"
-              data-testid="button-mobile-resume"
-            >
-              Download Resume
-            </Button>
+            <a href="/ABHINAV-TIWARI-Resume.pdf" download>
+              <Button 
+                className="mt-4 w-full"
+                variant="outline"
+                data-testid="button-mobile-resume"
+              >
+                Download Resume
+              </Button>
+            </a>
           </div>
         </div>
       )}

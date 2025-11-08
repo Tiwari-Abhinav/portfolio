@@ -38,31 +38,35 @@ export default function Hero() {
             >
               View My Work
             </Button>
-            <Button 
-              size="lg" 
-              variant="outline"
-              data-testid="button-download-resume"
-            >
-              Download Resume
-            </Button>
+            <a href="/ABHINAV-TIWARI-Resume.pdf" download>
+              <Button 
+                size="lg" 
+                variant="outline"
+                data-testid="button-download-resume"
+              >
+                Download Resume
+              </Button>
+            </a>
           </div>
           
           <div className="flex gap-4 justify-center pt-6">
             <a 
-              href="https://github.com" 
+              href="https://github.com/yourusername" 
               target="_blank" 
               rel="noopener noreferrer"
               className="hover-elevate active-elevate-2 p-3 rounded-lg border bg-card"
               data-testid="link-github"
+              title="GitHub Profile"
             >
               <Github className="w-6 h-6" />
             </a>
             <a 
-              href="https://linkedin.com" 
+              href="https://linkedin.com/in/yourprofile" 
               target="_blank" 
               rel="noopener noreferrer"
               className="hover-elevate active-elevate-2 p-3 rounded-lg border bg-card"
               data-testid="link-linkedin"
+              title="LinkedIn Profile"
             >
               <Linkedin className="w-6 h-6" />
             </a>

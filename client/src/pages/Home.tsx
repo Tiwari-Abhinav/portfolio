@@ -7,8 +7,11 @@ import Skills from "@/components/Skills";
 import Projects from "@/components/Projects";
 import Certifications from "@/components/Certifications";
 import Contact from "@/components/Contact";
+import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 
 export default function Home() {
+  useScrollAnimation();
+  
   return (
     <div className="min-h-screen">
       <Navigation />
